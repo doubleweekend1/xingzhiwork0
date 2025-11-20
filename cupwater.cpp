@@ -1,10 +1,10 @@
-//锟斤拷锟斤拷 a[i] ,锟斤拷max(a[i]+a[j])*(j-i)=f(i,j) 
+//max(a[i]+a[j])*(j-i)=f(i,j) 
 
 
 #include <bits/stdc++.h>
 using namespace std;
 const int N=10000005;
-int n,a[N],m,b[N],topl,topr,bl[N];//best l to i =bl[i],b[i] 锟斤拷锟斤拷锟斤拷锟斤拷 
+int n,a[N],m,b[N],topl,topr,bl[N];//best l to i =bl[i],b[i] 
 int rub[N]={0};
 void del(){
 	m=0;
@@ -54,7 +54,7 @@ void del(){
 int f(int i,int j){
 	return (b[i]+b[j])*(j-i);
 }
-int find(int i,int l,int r){//锟斤拷[l,r]锟斤拷锟揭碉拷 f(i,j)锟斤拷锟斤拷j 
+int find(int i,int l,int r){
     int mx=INT_MIN,mj;
 	for(int j=l;j<=r;j++){
 		if(mx<f(i,j)){
